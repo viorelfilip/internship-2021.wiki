@@ -1,5 +1,7 @@
 Pentru cei care doriți să vă ocupați de validări, la pagina register, în fisierul .ts, în funcția registerMe() din consultant am implementat un exemplu simplu, care verifică dacă parola și confirmarea parolei sunt aceleași. În cazul în care nu sunt, este afișat un mesaj de eroare. Sper să vă ajute. Las mai jos codul comentat.
 
+
+
 if (this.model.password === this.confirmation.password){	//verifica daca parola modelului este aceeasi cu parola confirmarii
 	//daca da, se va executa codul de logare in aplicatie
     }else{
@@ -7,6 +9,8 @@ if (this.model.password === this.confirmation.password){	//verifica daca parola 
 
 	//altfel, am un string denumit error, care va lua valoarea mesajului pe care vreau sa-l afisez pe pagina in rosu
     }
+
+
 
 
 In fisierul html, voi avea linia:
